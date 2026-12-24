@@ -1,5 +1,7 @@
 # offline-license
 
+[![CI](https://github.com/tientran1234/offline-license/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tientran1234/offline-license/actions/workflows/ci.yml)
+
 Software licensing that works with the network cable unplugged.
 
 An issuing server signs a license with an Ed25519 private key. The product ships
